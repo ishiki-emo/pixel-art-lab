@@ -85,3 +85,5 @@ main{padding:12px 20px 20px}
 @media(min-width:1550px){.viewport{height:360px}}
 @media(max-width:1100px){.layout{grid-template-columns:230px minmax(0,1fr)}.layout>aside,.workspace-tabs{position:static;max-height:none;overflow:visible}}
 @media(max-width:650px){.layout{grid-template-columns:1fr}.layout>aside,.workspace-tabs{position:static;max-height:none;overflow:visible}}
+
+.language-control{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);white-space:nowrap}.language-control select{width:auto;min-width:92px;padding:6px 8px;font-size:12px}.header-actions{flex-wrap:wrap}html[lang=en] .workspace-tabs{flex-wrap:wrap}html[lang=en] .workspace-tabs button{white-space:normal}html[lang=en] .general-options>div{min-width:0}html[lang=en] .cardHead{min-height:78px}html[lang=en] .replay-aside h3{overflow-wrap:anywhere}@media(max-width:650px){.language-control span{display:none}.language-control select{min-width:80px}header{gap:12px;flex-wrap:wrap}}

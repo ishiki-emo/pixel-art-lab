@@ -1,0 +1,796 @@
+ドット絵比較ラボ	Pixel Art Lab
+画像はこのブラウザー内で処理	Images stay in your browser
+サンプルに戻す	Reset sample
+＋ 画像を読み込む	+ Open image
+画像を読み込む	Open image
+サンプルイラスト	Sample illustration
+ドロップでも読み込めます	You can also drop an image here
+デフォルトキャラクター	Default character
+画像を読み込んでいます	Loading image
+デフォルト画像を読み込んでいます	Loading default image
+デフォルト画像を読み込めませんでした。画像を選んでください。	Could not load the default image. Please open an image.
+画像を読み込めませんでした。ファイルを確認してください。	Could not load the image. Please check the file.
+PNG・JPEG・WebP・BMPの画像を選んでください。	Choose a PNG, JPEG, WebP or BMP image.
+変換しています	Converting
+変換できませんでした。別の画像や小さいサイズで試してください。	Conversion failed. Try another image or a smaller size.
+出力の長辺	Output long edge
+出力サイズ	Output size
+縦横比は元画像を維持します。	The source aspect ratio is preserved.
+数値は長辺。固定モードは縦横比を保って透明余白を追加します。	Numbers specify the long edge. Fixed modes preserve the aspect ratio and add transparent padding.
+色数の上限	Maximum colors
+縮小方法	Downsampling
+面積平均	Area average
+最近傍	Nearest neighbor
+表示倍率	Preview zoom
+格子	Grid
+変更点	Changes
+保護範囲を塗る	Paint protection
+保護を解除	Clear protection
+塗り終える	Finish painting
+共通パレット	Shared palette
+同じパレット・サイズで比較します。	Compare at the same size with the same palette.
+比較用：従来の色面整理	Legacy color cleanup
+比較用：従来の輪郭整理	Legacy contour cleanup
+従来処理でも小さな点を優先	Preserve small details in legacy processing
+従来処理の比較設定	Legacy comparison settings
+近い色の小さな塊を周囲へまとめます。	Merge small clusters of similar colors into their surroundings.
+内部の色境界の小さな突起を整えます。	Clean up small protrusions on internal color boundaries.
+原寸PNGを保存	Save native-size PNG
+縮小・減色だけ	Downsample and quantize
+従来の局所整理	Legacy local cleanup
+汎用：形と細部を整理	General shape and detail cleanup
+目・口の関係も整える	Refine eyes and mouth relationships
+髪型・毛束まで整理	Refine hair silhouette and clusters
+変わった場所に注目。	Inspect the changes.
+「変更点」をオンにすると、汎用整理と従来の整理は縮小・減色からの変更を、人物の追加補正は前の段階からの変更をピンクで表示します。	Enable Changes to highlight edits in pink. General and legacy results are compared with downsampling; character refinements are compared with the preceding stage.
+残したい線・文字・小さな飾りなどは「保護範囲を塗る」をオンにして、右端の画像をドラッグ。青い範囲はすべての整理から保護されます。塗った後に自動で再計算します。	Enable Paint protection and drag on the rightmost result to preserve lines, text or small ornaments. Blue regions are protected from cleanup. Processing updates when you finish painting.
+原寸PNGを書き出せます。透明度は128以上を不透明として処理し、半透明の縁は二値化します。輪郭整理は控えめな局所処理です。汎用整理は画像全体の色と境界を参照します。人物の補正は任意で追加できます。	Export native-size PNGs. Alpha values of 128 or above become opaque; partial transparency is converted to binary alpha. Contour cleanup is local and conservative. General cleanup uses colors and boundaries throughout the image. Character refinements are optional.
+いろいろな絵を、形と色面から整理する。	Refine shapes and color clusters across different images.
+風景・動物・小物・人物。縮小・減色、従来の整理、汎用整理を同じ条件で見比べられます。	Compare downsampling, legacy cleanup and general cleanup for landscapes, animals, objects and characters under the same conditions.
+結果比較	Compare results
+ハードウェア・色彩	Hardware & color
+整理・用途	Cleanup & profiles
+領域・境界	Regions & boundaries
+人物・髪	Character & hair
+ディザ・配置	Dither & placement
+制作リプレイ	Drawing replay
+操作メモ・出力仕様	Controls & export details
+表示環境・視認性QA・自動診断	Display, readability QA & diagnostics
+汎用・処理モード	General processing
+用途別ルール	Content profiles
+大切な場所を指定	Mark important regions
+境界表現（線・光・陰・色差）	Boundary style (line, light, shadow, color)
+目・口の位置	Eye & mouth landmarks
+髪型・毛束	Hair silhouette & clusters
+ディザ基本	Dither basics
+部位配色・陰影	Regional color & shading
+密度・配置整理	Density & placement
+境界ON	Boundary ON
+有効	Enabled
+適用	Applied
+固定解像度ディザ	Fixed-resolution dithering
+人物（目・口・髪）	Character (eyes, mouth, hair)
+汎用整理	General cleanup
+処理モード	Processing mode
+汎用：画像全体の形と色を整理	General: refine shapes and colors across the image
+人物：目・口・髪の補正も使う	Character: include eye, mouth and hair refinements
+残したい表現	Preserve style
+バランス	Balanced
+線・文字を優先	Prioritize lines and text
+大きな色面を優先	Prioritize large color clusters
+質感・細部を優先	Prioritize texture and details
+汎用整理の強さ	General cleanup strength
+いろいろな絵で試す	Try sample images
+元のデフォルト画像	Original default image
+風景のイラスト	Landscape illustration
+横向きの動物	Animal in profile
+植物・小物	Plants and objects
+線画・文字	Line art and text
+質感・グラデーション	Texture and gradients
+複数の人物	Multiple characters
+読み込んだ画像	Uploaded image
+画像の種類や顔の位置を決めつけず、境界・小さなアクセント・色面を参照します。汎用モードは位置指定なしで使えます。人物の補正は必要なときに選んでください。	Uses boundaries, small accents and color clusters without assuming an image type or face position. General mode needs no landmarks. Enable character refinements only when needed.
+試した候補と、採用・戻しの理由	Candidates and reasons for accepting or reverting
+大切な場所を、自由に指定する。	Mark the regions that matter.
+人物・動物・風景・小物のどこにでも、残したい特徴や整理の方針を塗れます。指定は任意です。	Paint preservation and cleanup instructions anywhere on characters, animals, landscapes or objects. Marking regions is optional.
+塗る場所の方針	Region instruction
+形・色を変えない	Preserve shape and color
+小さな特徴を優先	Prioritize small features
+色面をまとめる	Consolidate color clusters
+質感を残す	Preserve texture
+指定を消す	Erase instruction
+指定を解除	Clear instructions
+指定は絵の中の位置で保持するので、出力サイズを変えても引き継げます。画像を読み替えると指定をリセットします。	Instructions use source-image coordinates and survive output size changes. Opening a different image resets them.
+青：形を守る	Blue: preserve shape
+黄：特徴を優先	Yellow: prioritize features
+緑：面をまとめる	Green: consolidate clusters
+紫：質感を残す	Purple: preserve texture
+指定なしでも、画像全体を使って整理できます。	No marking required: cleanup uses the entire image.
+任意の場所の特徴や質感を指定	Mark features or texture in any region
+用途に合わせて、ドットの使い方を変える	Allocate pixels to suit the subject
+用途別の手続きルール	Procedural content profile
+オフ：これまでの比較	Off: original comparison
+小キャラ	Small sprite
+大きな人物画	Large portrait
+背景	Background
+メカ・小物	Mecha / objects
+この用途の推奨サイズにする	Use recommended size
+この用途の作例を読み込む	Load profile sample
+学習済みモデル・外部AIを使わず、画像の線・色面・細部と任意の重要箇所の指定から候補を作ります。	Generates candidates from lines, color clusters, details and optional priority markings. No trained models or external AI.
+下の「大切な場所を、自由に指定する」で「小さな特徴を優先」を塗ると、その場所への画素配分を検討します。顔・武器などの意味は自動認識しません。「形・色を変えない」と出力側の保護ブラシは描き直しから保護します。	Mark Prioritize small features in the regions panel to consider allocating more samples there. Faces and weapons are not recognized semantically. Preserve shape and color and the output protection brush prevent refinements.
+比較と制作動画について	Comparison and drawing video
+左：現在の汎用整理、中央：重要箇所へのサンプリング配分、右：用途別の形・色面整理。同じ寸法・パレットで比較します。配分は最大1ドット未満の移動を試し、元絵の重み付き復元誤差と変形の負担で採否を決めます。採用されない場合もあります。	Left: current general cleanup. Center: sampling allocation for important regions. Right: profile-specific shape and cluster cleanup. Size and palette are shared. Sampling shifts stay below one output pixel and are accepted only when the weighted reconstruction and deformation score improves.
+動画は現在の仕上がりから始まり、実際の配分・描き直し候補と採用・取り消しを抜粋します。手の動きを収録したものではありません。用途別ルールは長辺32〜256pxのモードで利用できます。	The video starts from the current result and shows selected allocation and refinement trials with their actual decisions. It is not a recording of human drawing. Content profiles support long-edge sizes from 32 to 256 pixels.
+識別点・細線・つながりを優先し、小さな特徴へ画素を配る	Prioritize identity cues, thin lines and connections; allocate samples to small features
+指定した目元などの細部と、広い色面のなめらかさを両立する	Balance marked facial details with smooth, broad color clusters
+大きな色面と構造を優先し、細かな色のちらつきをまとめる	Prioritize large shapes and structure; reduce small color fluctuations
+直線・角・細い部材を優先し、格子の移動を控えめにする	Prioritize straight edges, corners and thin parts with conservative grid shifts
+現在の汎用整理	Current general cleanup
+重要箇所へドットを配分	Allocate samples to priority regions
+用途別に形と色面を整理	Profile-specific shapes and clusters
+用途別処理に失敗しました。条件を変えて試してください。	Profile processing failed. Try different settings.
+用途や画像が変わったため録画を中止しました。	Recording canceled because the profile or image changed.
+用途別の画素配分と描き直し候補を評価しています	Evaluating sample allocation and refinement candidates
+用途別の手続き処理が完了	Procedural profile processing complete
+共通パレット（用途比較）	Shared palette (profile comparison)
+案は同じパレット・サイズです。	results share the same palette and size.
+現在の仕上がり	Current result
+用途別検証の人物作例	Portrait study sample
+境界を、線・光・陰・色差で仕上げる。	Refine boundaries with lines, light, shadow and color.
+全体の方針に、部分の上書きと保護を重ねます。AIを使わない追加処理です。	Combine a global policy with local overrides and protection. This optional stage uses no AI.
+境界表現をオン	Enable boundary refinement
+全体の方針	Global policy
+くっきり	Crisp
+柔らかく	Soft
+背景になじませる（固定背景用）	Blend with fixed background
+輪郭の基本	Outline style
+素材に合わせた色線	Material-colored outlines
+濃い線	Dark outlines
+線を控える	Minimal outlines
+処理の強さ	Strength
+使用する背景	Background context
+未指定・変化する背景	Unspecified / changing background
+固定の単色背景	Fixed solid background
+固定背景色	Fixed background color
+縁の光の方向	Rim light direction
+指定なし	Unspecified
+全体の縁の光を試す	Try rim lighting globally
+部分への上書き	Local override
+線で表す	Use line
+光で表す	Use light
+陰で表す	Use shadow
+色差で表す	Use color contrast
+保護する	Protect
+部分指定を消す	Erase local override
+この機能の保護を消す	Erase boundary protection
+指定の強さ	Override priority
+優先する（悪化したら戻す）	Prefer (revert if worse)
+固定する（別方式へ切り替えない）	Lock method (no substitution)
+ブラシの大きさ	Brush size
+部分指定と保護を解除	Clear overrides and protection
+境界付近をざっくり塗ってください。「固定」は表現方式の指定です。改善する候補がなければ現状を維持します。既存の保護は、このパネルから解除できません。	Paint roughly along a boundary. Lock method restricts the rendering method; it does not force an edit. If no candidate improves the result, the current pixels stay unchanged. Protection from other panels cannot be cleared here.
+線：青／光：黄／陰：紫／色差：緑／保護：赤。枠は処理対象の境界候補です。	Line: blue / Light: yellow / Shadow: purple / Color: green / Protection: red. Boxes mark boundary candidates.
+境界表現を適用	Boundary-refined result
+変更点を表示	Show changes
+境界表現の原寸PNGを保存	Save boundary result as native-size PNG
+採用・見送り・適用できなかった場所	Accepted, reverted and unavailable edits
+表情や部位の意味は自動認識しません。元の色、隣接する色面との分離、指定表現への近さを評価します。数値は美的な正解ではありません。	Expressions and body parts are not recognized semantically. Evaluation considers original colors, separation of adjacent clusters and the requested style. Scores are not a measure of aesthetic correctness.
+同じサイズ・パレット・透過配置で比較します。制作動画は実際の候補と採否を抜粋し、右の完成画像まで再生します。PC-98の固定解像度モードでは非適用です。固定背景は表示・評価用で、PNGは元の透過を保ちます。	Compare with matching size, palette and transparency. The video shows selected actual trials and ends at the right-hand result. Not applied in fixed-resolution PC-98 modes. The fixed background is for preview and evaluation; PNG transparency is preserved.
+境界表現の設定が変わったため録画を中止しました。	Recording canceled because boundary settings changed.
+固定解像度モードでは非適用です。指定は保持しています。	Not applied in fixed-resolution mode. Your instructions are retained.
+オフ：これまでの結果を使用します。指定は保持しています。	Off: using the original result. Your instructions are retained.
+オフ：これまでの結果を使用します。	Off: using the original result.
+境界の表現と保護を元画像に塗って指定	Paint boundary style and protection on the source image
+上	Up
+下	Down
+左	Left
+右	Right
+左上	Upper left
+右上	Upper right
+左下	Lower left
+右下	Lower right
+SFC〜PS1 ハードウェア制約と色彩を並べて比べる。	Compare SFC–PS1 hardware color constraints.
+色空間スナップ（R33）、色相シフト（R40）、8×8タイル色数制限（R34）、機種固有の半透明合成（R41）を現在の完成品と比較します。	Compare the current result with hardware color quantization (R33), hue shifting (R40), 8×8 tile color limits (R34) and hardware-specific transparency (R41).
+機種プリセット	Hardware preset
+色空間スナップ（R33）	Color quantization (R33)
+色相シフト（R40）	Hue shift (R40)
+タイル色数上限（R34）	Tile color limit (R34)
+オフ（通常減色）	Off (standard quantization)
+控えめ（明部暖色・暗部寒色）	Subtle (warm highlights, cool shadows)
+機種固有の半透明確認（R41）	Hardware transparency preview (R41)
+半透明のテスト背景色	Transparency test background
+半透明テスト背景色	Transparency test background
+現在の完成品（基準）	Current final result (reference)
+ハードウェア制約・色彩適用後	Hardware-constrained result
+変更点をピンク表示	Highlight changes in pink
+適用後の原寸PNGを保存（背景非焼込）	Save native-size PNG (without background)
+半透明合成（R41）はテスト背景上での見え方確認専用です。PNG保存時は元の透過を維持したまま、色空間・色相シフト・8×8タイル制限の結果を書き出します。	Transparency blending (R41) is a preview against the test background only. PNG export preserves source transparency and includes color quantization, hue shifting and tile limits.
+カスタム	Custom
+制限なし	No limit
+（制約なし）	(no constraints)
+色（4bpp標準）	colors (standard 4bpp)
+色（節約）	colors (economy)
+色（2bpp相当）	colors (2bpp equivalent)
+通常不透明	Opaque
+（50%半透明）	(50% transparency)
+（輝度半減）	(half brightness)
+（市松1px透過）	(1px checkerboard transparency)
+加算（B + F）	Add (B + F)
+減算（B - F）	Subtract (B - F)
+25%加算（B + 0.25F）	25% add (B + 0.25F)
+（BGR555・8×8 15色）	(BGR555, 15 colors per 8×8)
+（RGB333・8×8 15色）	(RGB333, 15 colors per 8×8)
+（RGB444・8×8 15色）	(RGB444, 15 colors per 8×8)
+（RGB555・Mesh確認）	(RGB555, mesh preview)
+（RGB555・STP加算確認）	(RGB555, STP add preview)
+完成品にテレビ風の走査線	TV scanlines on final result
+濃さ	Opacity
+表示PAR	Pixel aspect ratio
+正方形	Square
+横長	Wide pixels
+縦長	Tall pixels
+NTSC横滲み	NTSC horizontal bleed
+発光膨張	Bloom
+視認性QA	Readability QA
+通常表示	Normal
+グレースケール（明度差）	Grayscale (luminance)
+単色シルエット	Solid silhouette
+検証背景	Test background
+市松（標準）	Checkerboard (default)
+暗背景	Dark background
+中間背景	Mid-gray background
+明背景	Light background
+診断表示	Diagnostics
+孤立ドット候補	Isolated-pixel candidates
+L字二重線候補	L-shaped double-line candidates
+タイル15色超	Tiles exceeding 15 colors
+表示・診断専用のプレビューです。原寸PNGの画素は変えません。診断は自動修正せず確認候補として表示します。	Display and diagnostics only. Native-size PNG pixels are unchanged. Diagnostics flag candidates for inspection; they do not apply automatic fixes.
+この子らしい目と、口元を残す。	Preserve the character's eyes and expression.
+目・口の元の形を手がかりに、ドットの配置と色を比較して描き直します。	Compare pixel placements and colors using the source shapes of the eyes and mouth.
+位置のボタンを選んで画像をクリック。キーボードの矢印キーでも移動できます。	Select a landmark button and click the image. Arrow keys can also move the selected landmark.
+左側の目	Left eye
+右側の目	Right eye
+口元	Mouth
+飾り・特徴	Accent / feature
+位置を推定し直す	Re-estimate landmarks
+この位置を使う	Confirm landmarks
+目・口を元画像に寄せて描き直す	Refine eyes and mouth toward the source
+飾り・特徴の位置も使う	Include accent landmarks
+目・飾りの色を減色で優先する	Prioritize eye and accent colors
+描き直しの検討量	Refinement search strength
+単体・正面に近い人物向けの試作です。部位は指定した目・口から大まかに区分します。位置の自動推定は顔認識ではないため、読み込んだ画像では3点を確認してから「この位置を使う」を押してください。細い口の線は1ドットでも読み取れるよう強調します。誤差値は、この試作用の形・色の比較指標です。本人らしさ全体を判定するAIではありません。	A prototype for a single, roughly front-facing character. Regions are estimated from marked eyes and mouth. Landmark estimation is not face recognition: check all three points before confirming. Thin mouth lines may be emphasized at one pixel. Error scores compare shapes and colors; no AI evaluates overall identity.
+指定した位置で、部位ごとの制作と表情の比較を行います。	Confirmed landmarks are used for regional drawing and expression comparisons.
+位置は未確定です。左側の目・右側の目・口元を確認してください。	Landmarks are unconfirmed. Check the left eye, right eye and mouth.
+目と口の位置関係を確認してください。	Check the relative positions of the eyes and mouth.
+特徴の描き直しはオフ。部位ごとの制作順は使います。	Feature refinement is off. Regional drawing order is still used.
+目・口の位置を確定すると、特徴の描き直しを比較できます。	Confirm eye and mouth landmarks to compare feature refinements.
+目・口の位置を確認すると比較できます。小さい画像や明暗差が足りない領域は補正を見送ります。	Confirm eye and mouth landmarks to compare. Refinement is skipped for very small images or regions with insufficient contrast.
+このキャラは眼鏡をかけている	This character wears glasses
+目・口の関係を守る候補も比較する	Compare candidates that preserve eye and mouth relationships
+指定した位置と元絵の明暗を手がかりに、目の境界・明るい隙間・口の位置を比較します。眼鏡がない絵では眼鏡の指定を外してください。表情の意味や本人らしさの最終判断は、並べて確認できます。	Uses landmarks and source luminance to compare eye boundaries, bright gaps and mouth placement. Disable glasses for characters without them. Compare the results yourself to judge expression and identity.
+候補を選ぶと、制作リプレイの比較場面に移動します。関係の補正で試した候補はすべて収録します。	Select a candidate to jump to its replay comparison. All relationship refinement trials are included.
+関係の補正はオフ。目・口の比較結果は、これまでの仕上がりと同じです。	Relationship refinement is off. The result matches the preceding eye and mouth stage.
+髪型を残し、毛束の形を整える。	Preserve the hairstyle; refine its clusters.
+髪の範囲と分かれ目・毛先を確認して、小さな凹凸や色面の候補を比べます。	Check the hair region, parting and tips, then compare small contour and color-cluster edits.
+髪の範囲と残す点を指定	Mark the hair region and protected anchors
+画像上の操作	Image editing tool
+髪の色を拾う	Pick hair color
+髪の範囲を足す	Add hair region
+髪の範囲を除く	Remove hair region
+形を残す点を置く	Place shape anchor
+指定を1つ戻す	Undo instruction
+範囲を推定し直す	Re-estimate region
+緑は髪として扱う範囲、黄色は形を残す点です。髪の色を拾い、範囲を足す・除く操作で調整できます。目・口・保護範囲は髪の補正から除外します。細かな毛先や前髪の分かれ目には「形を残す点」を置けます。	Green marks the hair region; yellow marks shape anchors. Pick a hair color and add or remove areas to adjust the region. Eyes, mouth and protected areas are excluded. Place anchors on important tips and partings.
+髪型・毛束の整理を比較する	Compare hair silhouette and cluster refinements
+整理の検討量	Cleanup search strength
+この範囲を髪として使う	Confirm hair region
+髪で試した候補と、戻した理由	Hair candidates and reasons for reverting
+候補を選ぶと、動画の比較場面へ移動します。髪の候補は採用・取り消しをすべて再生します。	Select a candidate to jump to its video comparison. All accepted and reverted hair trials are replayed.
+範囲は色と目の位置からの推定です。別の画像では範囲を確認して確定してください。外形は元から1ドット以内で検討し、つながり・隙間と残す点を守ります。不透明な背景の画像では、毛束の色面を中心に整理します。数値は形の整理の目安です。気持ちよい形になったかは、前後を見比べて選べます。	The region is estimated from color and eye positions. Check and confirm it for other images. Contour edits stay within one pixel while preserving connectivity, gaps and anchors. On opaque backgrounds, cleanup focuses on hair color clusters. Scores are guides; compare before and after to judge the shape.
+範囲は未確定です。色を拾って緑の範囲を確認し、「この範囲を髪として使う」を押してください。	Hair region unconfirmed. Pick a color, check the green region and confirm it.
+髪の整理はオフ。最後の結果は目・口の補正後と同じです。	Hair cleanup is off. The final result matches the eye and mouth refinement.
+髪の範囲を確定すると、候補の比較ができます。	Confirm the hair region to compare candidates.
+髪の範囲が少ないか、目・口の位置が未確定のため見送ります。	Skipped: the hair region is too small or eye and mouth landmarks are unconfirmed.
+少色数とディザの研究室	Limited-color dithering lab
+固定640×480／640×400を選ぶと有効になります。縦横比を保ち、余白は透明。共通の最大16色・RGB各4bitで比較します。	Available at fixed 640×480 or 640×400. Preserves aspect ratio with transparent padding. Compare with a shared palette of up to 16 colors and 4 bits per RGB channel.
+規則的な模様	Ordered pattern
+の網点	 dot pattern
+斜めの線模様	Diagonal line pattern
+粒を許容する度合い	Dither texture tolerance
+階調を優先	Prioritize tonal gradation
+今回の判断ルールと参考資料	Decision rules and references
+単位で混ぜる2色を選び、網点の密度で中間色を表現。輪郭や細い線、保護した箇所にはディザを控えます。さらに16×16単位で、平均色の誤差・粒の強さ・輪郭への影響を比較し、改善しない案を戻します。肌や金属などの意味を自動認識する処理ではありません。	blocks choose two colors and vary dot density to represent intermediate tones. Dithering is reduced on contours, thin lines and protected regions. Trials are evaluated in 16×16 blocks for average color error, texture strength and contour effects. Unhelpful edits are reverted. Materials such as skin or metal are not recognized semantically.
+制作映像は最大30領域の実際の候補比較を抜粋し、残りはまとめて仕上げます。人の手打ち記録ではありません。既存の形整理・人物補正とは別の高解像度処理です。	The video selects actual trials from up to 30 regions and batches the rest. It is not a human drawing recording. This high-resolution stage is separate from shape cleanup and character refinement.
+技法・実装ルール・限界・出典を読む	Read techniques, implementation rules, limits and sources
+日本のギャルゲーCG：追加調査と次の設計案	Japanese visual-novel CG: further research and design proposals
+階調・曲面・細線のディザ検証	Dither study: tones, curved surfaces and thin lines
+輪郭・色面を評価したディザ	Contour- and cluster-aware dithering
+規則的ディザ・輪郭保護なし	Ordered dithering without contour protection
+減色のみ・ディザなし	Quantization only, no dithering
+ディザ処理に失敗しました。条件を変えて試してください。	Dithering failed. Try different settings.
+高解像度の色とディザを別スレッドで評価しています	Evaluating high-resolution colors and dithering in a worker
+条件が変わったため録画を中止しました。	Recording canceled because settings changed.
+ギャルゲーCGの知識を使った比較（固定解像度）	Visual-novel CG techniques (fixed resolution)
+部位の配色と、陰・影を設計する	Design regional colors and shading
+元絵に肌・髪・瞳を塗って指定します。顔の自動認識は使いません。配色後、指定した陰・影と素材に合わせて候補を比較します。	Paint skin, hair and eyes on the source. No automatic face recognition is used. After palette allocation, compare candidates using your material and shading markings.
+肌に予約する色数	Reserved skin colors
+髪に予約する色数	Reserved hair colors
+瞳に予約する色数	Reserved eye colors
+未指定の部位の予約は残りへ戻します。同じ実色は共有するので、実際の専用色数は予約値より少ないことがあります。背景や服にも残りの色を使います。	Unused regional reservations return to the remaining budget. Identical colors are shared, so exclusive color counts may be lower than reservations. Remaining colors are also used for backgrounds and clothing.
+部位指定済みの作例で試す	Try a sample with marked regions
+ブラシの直径（出力px）	Brush diameter (output pixels)
+塗る意味	Brush category
+部位（重ね塗りで変更）	Material region (paint to overwrite)
+肌（ピンク）	Skin (pink)
+髪（茶）	Hair (brown)
+瞳（青）	Eyes (blue)
+部位指定を消す	Erase material region
+陰・影（部位とは別に重ねる）	Shading (separate overlay)
+柔らかい陰（緑）	Soft shading (green)
+硬い影（紫）	Hard shadow (purple)
+陰・影の指定を消す	Erase shading
+部位と陰・影は別のマスクです。肌を指定した後、その上に硬い影を指定できます。瞳は粒を抑え、明るいアクセントと細い線を優先します。	Material and shading masks are separate. For example, mark skin and then overlay a hard shadow. Eyes use less dithering and prioritize bright accents and thin lines.
+保護ブラシは配色後の結果からの描き直しを止めます。色数配分そのものによる色の変更は対象外です。	The protection brush prevents refinements after palette allocation. It does not prevent color changes caused by palette allocation itself.
+左から「現在の結果」「色数配分だけ変更」「素材・陰影も整理」。左と右はパレットが異なります。動画は配色後から始まり、塗り方の候補と取り消しを抜粋します。	Left to right: current result, palette allocation only, then material and shading refinement. The left and right palettes differ. The video starts after allocation and shows selected painting trials and reversions.
+単色で影・瞳をくっきり残す	Use solid colors for distinct shadows and eyes
+広い色対で階調を出す	Use wider color pairs for gradation
+隣接する色で柔らかくつなぐ	Blend transitions with neighboring colors
+現在のディザ（従来配色）	Current dithering (original palette)
+肌・髪・瞳へ色数を配分	Allocate colors to skin, hair and eyes
+素材・柔らかい陰・硬い影も整理	Refine materials, soft shading and hard shadows
+配色後のパレット（中央・右）	Allocated palette (center and right)
+左の従来配色は別パレットです。	The original palette on the left is different.
+肌・髪・瞳の予約合計を色数上限	Keep the total skin, hair and eye reservations within the color limit of 
+以下にしてください。未指定部分にも1色以上を残します。	. Leave at least one color for unmarked regions.
+部位・陰影の指定付き作例	Sample with material and shading masks
+現在の結果に、ドットの配置整理を追加して比較	Compare the current result with refined pixel placement
+柔らかい色の境界で密度をつなぎ、周囲も含めて候補を比較。最後に近傍2ドットの交換を試します。強い線・透過の縁・保護範囲・指定した瞳と硬い影には触れません。改善しない案は戻すため、変更されない領域もあります。	Connect dither densities across soft transitions and evaluate the surrounding region. Finally, try swapping nearby pixels. Strong lines, transparent edges, protection, marked eyes and hard shadows are preserved. Unhelpful edits are reverted, so some regions stay unchanged.
+現在の結果と配置整理を比較	Compare current result and placement cleanup
+遷移帯の片側の幅（原寸px）	Transition band half-width (native pixels)
+少数ドットの変更上限	Pixel-swap edit budget
+模様の順位と位置合わせを共通にした濃度変化、隣接する濃度の編み直し、色の面積比を保つ交換を評価します。色数を増やすぼかしや、全体へのランダムノイズは使いません。動画では各工程の採用・見送りを最大5件ずつ抜粋し、その間の採用済み変更も反映します。抜粋以外も含めた処理順を保ち、取り消しと完成結果を一致させます。	Evaluates aligned density patterns, neighboring density transitions and swaps that preserve color area ratios. No extra-color blur or global random noise is added. The video selects up to five accepted and rejected trials per stage and applies omitted accepted edits in order, preserving rollback and final-image consistency.
+周辺の資料を参考にした独自の近似処理です。エルフの社内手順や職人の操作記録を再現したものではありません。	An original approximation informed by public references. It does not reproduce Elf's internal workflow or an artist's recorded operations.
+固定640×480／640×400で動きます。左：現在の仕上がり、中央：密度・継ぎ目を整理、右：少数ドットの仕上げも追加。3案は同じパレットです。部位配色を有効にしている場合は、その仕上がりから始めます。	Available at fixed 640×480 or 640×400. Left: current result. Center: density and seam cleanup. Right: additional pixel polish. All three share a palette. If regional coloring is enabled, its result is the starting point.
+この配色・陰影の仕上がりを、配置整理の比較元に使います。配置整理をオフにすると、配色と陰影の3段階比較へ戻ります。	This coloring and shading result is used as the placement baseline. Turn placement cleanup off to return to the three-stage color and shading comparison.
+配置整理の判断・検証・限界を読む	Read placement decisions, validation and limits
+密度・模様の境目を整理	Refine density and pattern seams
+少数ドットの仕上げも追加	Add sparse-pixel polish
+置いて、見直して、仕上げる。	Place, review and refine.
+大きな色面から、領域ごとの形と細部へ。実際に比較した候補の採用・取り消しを再生します。	Work from broad color clusters to regional shapes and details. Replay actual candidate trials, accepted edits and reversions.
+制作過程	Drawing process
+準備中	Preparing
+画像を読み込むと開始できます。	Open an image to begin.
+元絵と制作中のドット絵を並べた制作映像	Drawing video showing the reference beside the pixel art
+直近の制作履歴	Recent drawing decisions
+カメラ	Camera
+領域に寄り、ときどき全体を見る	Follow regions with periodic overview
+全体を固定して表示	Fixed overview
+制作を再生	Play drawing
+一時停止	Pause
+1手進める	Next step
+最初に戻す	Restart
+速さ	Speed
+ゆっくり	Slow
+標準	Standard
+速い	Fast
+早送り	Very fast
+完成を見る	View final result
+保存形式	Export format
+動画を保存	Save video
+制作過程の再生位置	Drawing replay position
+色置きの順序はプログラムが組み立てた制作プランです。採用・戻しは、現在の整理処理が実際に比較・判定した履歴です。人の操作記録ではありません。汎用整理で試した候補は、採用・取り消しをすべて再生します。人物モードでは目・口・髪の候補も加わります。ズームと全体表示は制作の節目に合わせた演出です。動画は元絵と並ぶ1280×720の映像です。動画は選択した形式・速さで最後まで再生して保存します。MP4未対応のブラウザーではWebMを利用できます。	Pixel placement follows a program-generated drawing plan. Accept and revert events are actual cleanup decisions, not recorded human actions. General cleanup replays all trials; character mode adds eye, mouth and hair candidates. Camera close-ups and overviews are staged around process milestones. Videos are 1280×720 with the reference alongside the work, recorded to completion at the chosen speed and format. Use WebM if MP4 is unavailable.
+このブラウザーはMP4の直接録画に対応しています。	This browser supports direct MP4 recording.
+このブラウザーではMP4の直接録画が使えません。WebMを選ぶか、MP4対応ブラウザーで開いてください。	Direct MP4 recording is unavailable. Choose WebM or use a browser with MP4 support.
+録画を中止	Stop recording
+録画を中止しました。	Recording canceled.
+画像や条件が変わったため録画を中止しました。	Recording canceled because the image or settings changed.
+選択した形式で録画できません。保存形式を変更してください。	Cannot record in this format. Choose another export format.
+選択した形式で録画を開始できませんでした。別の保存形式でお試しください。	Could not start recording in this format. Try another format.
+録画を開始できませんでした。別の保存形式でお試しください。	Could not start recording. Try another format.
+録画に失敗しました。別の保存形式でお試しください。	Recording failed. Try another format.
+指定形式の動画を作れませんでした。別の保存形式でお試しください。	Could not create the requested video format. Try another format.
+録画データが空でした。もう一度お試しください。	The recording was empty. Please try again.
+形式で制作過程の動画を保存しました。	 drawing video saved.
+で録画中です。このタブを開いたまま、完成までお待ちください。	 recording in progress. Keep this tab open until it finishes.
+で録画中です。完了までそのままお待ちください。	 recording in progress. Please wait until it finishes.
+動画パターン	Video style
+プロセスHUD（パレット・仕様バッジ）	Process HUD (palette and settings)
+解説フル版（全工程リプレイ）	Full process replay
+解説フル版＋ハードウェア仕上げ	Full replay + hardware finish
+短尺プロセス・ダイジェスト（約12秒）	Short process digest (about 12 seconds)
+レトロハード横断ショーケース（SFC/MD/CPS/SS/PS1）	Retro hardware showcase (SFC/MD/CPS/SS/PS1)
+工程数に応じて自動	Duration depends on process length
+全工程＋ハード仕上げ	Full process + hardware finish
+ステップ要約	-step summary
+機種比較	-hardware comparison
+プロセス動画	Process video
+ドット絵	Pixel art
+元絵	Reference
+制作中	Work in progress
+出力プレビュー	Output preview
+縮小・減色（基準）	Downsampling and quantization (baseline)
+候補比較と形・色面の整理	Candidate review and shape / cluster cleanup
+整理後の完成ドット絵	Final refined pixel art
+視認性QA：グレースケール＆シルエット	Readability QA: grayscale and silhouette
+視認性QA：単色シルエット	Readability QA: solid silhouette
+ハードウェア制約＆色相シフト	Hardware constraints and hue shift
+ブラウン管（CRT）実機風プレビュー	CRT-style display preview
+ハードウェア色空間スナップ	Hardware color quantization
+色相シフト＆8×8タイル制約	Hue shift and 8×8 tile limits
+実機CRT表示プレビュー	CRT display preview
+（24-bit 完成ドット絵）	(24-bit final pixel art)
+（VDP1 Mesh透過）	(VDP1 mesh transparency)
+（PS1 半透明合成）	(PS1 transparency blending)
+基準出力：	Reference output: 
+元絵から	From the source: 
+色の共通パレットへ縮小・減色	-color shared palette after downsampling and quantization
+局所候補を比較し	Compared local candidates; refined 
+ドットを整理（ピンクが変更箇所）	pixels (changes in pink)
+細部・輪郭・色面を整えた完成状態（明度幅	Final detail, contour and cluster cleanup (luminance range: 
+明度差（	Luminance range (
+）と外形シルエットの可読性を検査（R37）	) and silhouette readability checks (R37)
+単色シルエットでポーズ・頭身・特徴の伝わりやすさを確認（R37）	Inspect pose, proportions and distinctive features in a solid silhouette (R37)
+ルール評価	Rule-based evaluation
+明度分離	Luminance separation
+シルエット	Silhouette
+（潰れ	(merged colors: 
+色制限（潰れ	-color limit (merged colors: 
+色制限（リマップ	-color limit (remapped: 
+へ量子化（実色	quantization (distinct colors: 
+・色相シフト・8×8 15色制限・横長PAR 8:7（実色	, hue shift, 15 colors per 8×8, wide PAR 8:7 (distinct colors: 
+・8×8 15色制限・NTSCコンポジット横滲み（実色	, 15 colors per 8×8, NTSC composite bleed (distinct colors: 
+・8×8 15色制限・384×224由来の縦長PAR 7:9（実色	, 15 colors per 8×8, tall PAR 7:9 from 384×224 (distinct colors: 
+＋VDP1固有の市松1px透過（Mesh Mode）プレビュー	 + VDP1 1px checkerboard transparency (Mesh Mode) preview
+＋STP半透明（50%合成）による32bit世代の2D表現プレビュー	 + STP transparency (50% blend), a 32-bit-era 2D preview
+・NTSC横滲み・蛍光体発光膨張・走査線で当時の見え方を再現	, NTSC horizontal bleed, phosphor bloom and scanlines for a period-style display
+補正・発光膨張・走査線で実機表示の仕上がりを確認（原寸PNG非改変）	 correction, bloom and scanlines for a display preview (native PNG unchanged)
+白紙からスタート	Start with a blank canvas
+まずは、全体の色と配置から。	Begin with the overall colors and layout.
+再生・一時停止・1手送りで、途中の状態も確認できます。	Play, pause or step through the intermediate states.
+採用した変更を次の作業へ引き継ぎます。	Keep the accepted edit for subsequent steps.
+試した色を取り消して、直前の状態に戻しました。	Revert the trial colors to the previous state.
+（小さいほど近い）	(lower is closer)
+比較中：色差	Trial color difference: 
+次の手で採用・見送りを判定	accept or revert in the next step
+元画像の形・位置との誤差	Source shape and position error
+全体のバランスを確認	Review overall balance
+全体表示	Overview
+全体を見直す	Review the whole image
+元絵と全体を見比べる	Compare reference and overview
+引いて、元絵と全体のバランスを見比べる	Zoom out to compare overall balance with the reference
+部位の仕上がりを全体の中で確認する	Review the refined region in context
+修正が続いたので、一度引いて全体の形と配置を確認する	Zoom out after several edits to review overall shapes and placement
+全体を見たあと、同じ部位の調整に戻る	Return to the region after reviewing the whole image
+を拡大して、ドットの形を確認する	: zoom in to inspect pixel shapes
+に寄る	: close-up
+に戻る	: return
+を拡大	: close-up
+全体の下描き	Overall block-in
+大まかな色置き	Broad color placement
+広い色面を置き、全体の配置をつかむ	Block in broad colors to establish the overall layout
+全体を見比べながら、大きな色と配置を置きます	Place broad colors and shapes while reviewing the whole image
+形を絞る	Refine the shape
+細部を打つ	Place details
+同じ色のつながりをたどり、1ドットずつ仕上げる	Follow connected colors and refine one pixel at a time
+領域ごとの仕上げと、特徴の見直しが完了しました	Regional finishing and feature review complete
+色の塊と輪郭の整理が完了しました	Color cluster and contour cleanup complete
+顔全体	Whole face
+髪・頭の外形	Hair and head silhouette
+顔の面	Face planes
+目・口の補正まで	Eye and mouth refinement
+服・胴体	Clothing and torso
+口元の配置	Mouth placement
+背景・服	Background and clothing
+透明部分	Transparent region
+髪の上側の毛束	Upper hair cluster
+左下の毛束	Lower-left hair cluster
+右下の毛束	Lower-right hair cluster
+左上の領域	Upper-left region
+右上の領域	Upper-right region
+左下の領域	Lower-left region
+右下の領域	Lower-right region
+上側の領域	Upper region
+下側の領域	Lower region
+左側の領域	Left region
+右側の領域	Right region
+中央の領域	Center region
+色面の境界	Color cluster boundary
+境界表現の仕上げ	Boundary finishing
+境界表現を見直す	Review boundary style
+境界表現を採用	Accept boundary refinement
+境界表現の指定を反映した仕上がり	Final result with boundary instructions applied
+現在の仕上がりから、指定した線・光・陰・色差を比較する	Compare requested lines, light, shadow and color contrast from the current result
+他の境界で採用した変更を反映	Apply accepted edits from other boundaries
+指定表現・色の保持・分離の評価	Requested style, color preservation and separation score
+指定表現への近さが改善し、保護・透過・パレット条件を維持	Improves the requested style while preserving protection, alpha and palette constraints
+元の色や周囲の分離を保つ方が有利	Preserving the original color and surrounding separation is preferable
+周囲との融合で細い特徴を失うため	Would merge with surroundings and lose a thin feature
+指定方式で改善する候補なし	No improving candidate for the requested method
+現在のパレットに使える候補色なし	No suitable candidate in the current palette
+専用の暗い線がなく、現在の色面を維持	No dedicated dark outline; preserve the existing color cluster
+重なりの根拠を指定してください	Mark the overlap explicitly
+縁の光の方向が未指定	Rim light direction is unspecified
+で境界を表す	 boundary rendering
+の候補を比較	 candidate comparison
+の境界	 boundary
+線	Line
+光	Light
+陰	Shadow
+この範囲と残す点で、髪型を比較します。	Compare the hairstyle using this region and its anchors.
+この色の最後の点を消さない	Preserve the last pixel of this color
+つながりや隙間の数が変わる	Connectivity or gap count would change
+元の外形から1ドットを超えて離れる	Would move more than one pixel from the original silhouette
+元の色・境界と面のまとまりを合わせて改善できない	Cannot improve original color, boundaries and cluster coherence together
+元絵の細部を保ちながら色面の評価が改善した	Improves cluster quality while preserving source details
+元絵の細部・色面・線の接続の誤差	Source detail, color-cluster and line-connectivity error
+元絵・色面・線の接続の誤差	Source, cluster and line-connectivity error
+分かれ目や毛束を示す濃い線を薄くする	Would weaken dark lines defining partings or hair clusters
+参照で濃い線を失うため取り消す	Revert: would lose a dark reference line
+参照の明暗・隙間・位置の誤差	Reference luminance, gap and position error
+参照の色・境界と色面の局所評価	Local reference-color, boundary and cluster score
+口の線の濃さを比較	Compare mouth-line darkness
+口の線や口角の高さが参照から離れるため取り消す	Revert: mouth line or corner height deviates from the reference
+口の線を1ドット動かす案	Try moving the mouth line by one pixel
+同じ格子で重要な細部を拾い直す	Resample important details on the same grid
+同じ毛束の近い中間色を面でそろえる案	Unify similar midtones within a hair cluster
+同じ評価規則で残りの領域を仕上げる	Finish remaining regions with the same evaluation rules
+周囲との色差が大きいので、この色を残す	Preserve this color because it contrasts strongly with its surroundings
+周囲も含む階調・継ぎ目の誤差が減った	Reduces tonal and seam error including the surrounding region
+周辺を含む階調・継ぎ目の誤差	Tonal and seam error including surroundings
+境界の色差が大きいため、輪郭を残す	Preserve the contour because boundary contrast is high
+境目の密度を編み直す	Reweave density at transitions
+外形の凹凸と参照からのずれを合わせて改善できない	Cannot improve contour irregularity and reference deviation together
+外形の小さなくぼみを埋める案	Try filling a small silhouette indentation
+外形の小さな出っ張りを削る案	Try removing a small silhouette protrusion
+外形を書き換える量が上限を超える	Contour edit budget exceeded
+密度を共通の順位でつなぐ	Connect densities with a shared rank pattern
+密度・模様の境目・少数ドットを仕上げる	Refine density, pattern seams and sparse pixels
+密度・継ぎ目・局所仕上げ	Density, seams and local polish
+小さくても周囲から目立つ点なので、細部として残す	Preserve this small, contrasting point as a detail
+小さな色の塊を近い色へまとめる	Merge small clusters into similar colors
+強い境界や小さなアクセントが薄くなる	Strong boundaries or small accents would weaken
+復元誤差と格子の変形の負担が改善を上回った	Reconstruction error and grid deformation outweigh the improvement
+接続を保ちながら、色境界の小さな突起を整える	Refine small boundary protrusions while preserving connectivity
+明るい隙間を塞ぐため取り消す	Revert: would close a bright gap
+明るい隙間を塞ぐ画素	Pixel would close a bright gap
+毛束の明るさの大きな配置が変わる	The large-scale hair luminance pattern would change
+毛束の面をまとめる	Consolidate hair clusters
+現在の仕上がりから配置を見直す	Review placement from the current result
+現在の汎用整理を比較元として置く	Use current general cleanup as the comparison baseline
+用途別の形と識別点を見直す	Review profile-specific shapes and identifying features
+目の境界を1ドット動かす案	Try moving an eye boundary by one pixel
+目の明暗の配置を比較	Compare eye luminance patterns
+目・口の明暗の重心が許容範囲を外れるため取り消す	Revert: the eye or mouth luminance centroid exceeds tolerance
+眼鏡と目の間の明るい部分を比較	Compare bright gaps between glasses and eyes
+粒や輪郭への影響が改善を上回った	Texture or contour damage outweighs the improvement
+細い線の明暗を残す案	Try preserving thin-line contrast
+細い部分や小さな特徴を優先して残す	Prioritize thin parts and small features
+細部の明暗を1ドットで強める	Strengthen a detail's contrast with one pixel
+線が切れたり、別の塊がつながったりするため戻す	Revert: would break a line or join separate clusters
+線のつながりや細い隙間が変わる	Line connectivity or narrow gaps would change
+線・境界の形を比較する	Compare line and boundary shapes
+色の塊の統合で元絵や線への誤差が増えた	Merging clusters increases source or line error
+色の塊を検討	Review color clusters
+色面のまとまりと元の色の配置を合わせて改善できない	Cannot improve cluster coherence and original color layout together
+色面のまとまりを比較する	Compare color-cluster coherence
+色面の境目の形を整える案	Try refining the shape of a cluster boundary
+近い色の小さな塊をまとめ、細かなノイズを減らす	Merge small, similar-color clusters to reduce fine noise
+近い色の小さな面をまとめる案	Try merging small, similar-color patches
+近傍の2ドットを交換して整える	Refine by swapping two nearby pixels
+近傍の色を使って形と色面を整える	Refine shapes and clusters using neighboring colors
+配置の誤差を十分に減らせないため取り消す	Revert: placement error does not improve enough
+重要度を考慮した復元誤差＋格子変形	Importance-weighted reconstruction error + grid deformation
+重要度を重み付けした元絵の復元誤差が減った	Reduces importance-weighted source reconstruction error
+重要箇所へ寄せる	Shift toward important regions
+階調・継ぎ目への影響が改善を上回った	Tonal or seam damage outweighs the improvement
+面の色と輪郭の総合誤差が減った	Reduces combined color and contour error
+面の色差・粒・輪郭の誤差	Color, texture and contour error
+髪の外形を描き直す	Refine hair silhouette
+髪の外形・色面と参照からのずれ	Hair silhouette, cluster and reference deviation
+髪の高さや幅の区間が失われる	Would lose sections of hair height or width
+ドットの修正案を比較する	-pixel edit trial
+ドットの近い色を毛束の面へまとめる案	-pixel hair-cluster color merge trial
+ドットを別の色に置き換えて比較する	 pixels recolored for comparison
+ドット幅で塗り直し、形を細かくする	-pixel blocks refine the shape
+ドット幅で絞り込む	-pixel refinement pass
+のつながりに沿って1ドットずつ調整する	: refine one pixel at a time along connected colors
+の大きな色と配置を置く	: block in broad colors and layout
+の色面を	: color clusters, 
+の色面整理	 cluster cleanup
+の評価が改善した	 score improved
+の輪郭や粒への影響が改善を上回った	: contour or texture damage outweighs the improvement
+の配色を置く	: place regional colors
+の関係を比較する	: compare relationships
+の階調・輪郭・粒の総合誤差が減った	: reduces combined tonal, contour and texture error
+の領域でディザ候補を試す	: try a regional dither candidate
+の髪の比較	 hair comparison
+への影響が改善を上回った	: side effects outweigh the improvement
+を描き直す	: refine
+を整える	: clean up
+を見直す	: review
+他の領域で採用した配置を反映する	Apply accepted placements from other regions
+共通パレット（配置比較）	Shared palette (placement comparison)
+処理と制作動画について	Processing and drawing video
+人物モード（「整理・用途」タブ	Character mode (Cleanup & profiles tab
+処理モード：人物）を選ぶと、目・口・髪の補正パネルが有効になります。	Processing mode: Character) enables eye, mouth and hair refinement panels.
+キャラクターの特徴	Character features
+元画像の左側の目、右側の目、口の位置を指定	Mark the left eye, right eye and mouth on the source
+ドラッグして保護範囲を指定	Drag to paint protection
+ハードウェア色空間・色相シフト・タイル制約・半透明比較	Hardware colors, hue shifting, tile limits and transparency
+境界表現の調整	Boundary refinement
+変換結果の比較	Conversion comparison
+画像に合わせた整理	Image-aware cleanup
+髪型と毛束の整理	Hair silhouette and cluster cleanup
+肌・髪・瞳、柔らかい陰・硬い影をブラシで指定する元絵	Source image for marking skin, hair, eyes, soft shading and hard shadows
+現在の仕上がりと配置整理を、共通の	Current result and refined placement share 
+左は従来配色、中央・右は部位へ配分した共通	Left: original palette. Center and right: shared regional palette of 
+色（同色は共有）。塗り方候補：採用	 colors (identical colors shared). Painting trials accepted: 
+色で比較。動画は密度・継ぎ目・画素交換の実判定を抜粋します。	 colors. Video selects actual density, seam and pixel-swap decisions.
+色。RGB各4bit。動画は配色後の塗り方の比較です。	 colors, 4 bits per RGB channel. Video compares painting after palette allocation.
+。この配色・陰影の仕上がりを比較元に使用しています。動画は配置整理の履歴です。	. Using this color and shading result as the baseline. Video shows placement decisions.
+色、RGB各4bit。	 colors, 4 bits per RGB channel.
+件。制作映像は	. Video shows 
+候補を動画に抜粋。	 selected trials in the video.
+件。外形	. Contour edits: 
+件。明暗・位置の誤差	. Luminance and placement error: 
+件。縮小・減色から	. Edits since quantization: 
+件の採否を集計しています。	 total decisions.
+件を採用。目・口の補正後から	 accepted. Changes since eye and mouth refinement: 
+件・毛束	; hair clusters: 
+表示は先頭150件。全	Showing the first 150 entries out of 
+。指定した重要範囲へ向くサンプル点	. Samples pointing into priority regions: 
+。未指定用	. Unmarked regions: 
+。格子の最大移動	. Maximum grid shift: 
+。比較は「現在	. Comparison: current 
+。遷移対象	. Transition region: 
+、交換での変更操作数	; swap edits: 
+、形・色面 採用	; shape / cluster edits accepted: 
+用途別整理」です。	profile refinement.
+用途別の画素配分と描き直し	Profile-based sample allocation and refinement
+小キャラの識別点と輪郭	Small-sprite identity cues and contours
+人物の細部と色面	Portrait details and color clusters
+直線・角・部材のつながり	Straight edges, corners and part connections
+色面と細部のまとまり	Color-cluster and detail coherence
+完成品診断（参考）：孤立ドット候補	Final-result diagnostics (reference): isolated-pixel candidates 
+／ L字二重線候補	 / L-shaped double-line candidates 
+／ 8×8タイル超過	 / 8×8 overflow tiles 
+／ 8×8タイル	 / 8×8 tiles 
+（反転込重複	 (duplicates including flips: 
+・15色超	; over 15 colors: 
+） ／ 明度幅	) / luminance range 
+（量子化潰れ	 (colors merged by quantization: 
+色） ／ 色変化	 colors) / recolored pixels 
+境界候補	Boundary candidates
+指定範囲に境界なし	Marked pixels without boundaries
+指定を適用できず現状維持	Marked pixels kept unchanged
+光方向と異なる部分指定	Local overrides conflicting with light direction
+現状維持：	Unchanged: 
+整理の判定：採用	Cleanup decisions: accepted 
+採用：	Accepted: 
+戻す：	Reverted: 
+領域の比較：採用	Regional decisions: accepted 
+領域の判定を抜粋。共通の	 regional decisions selected. Shared palette of 
+：元の境界を参照しながら局所評価を改善	: improves the local score using original boundaries
+：元画像の形・位置との誤差を十分に減らせないため戻す	: revert because source shape and position error does not improve enough
+：元画像の形・位置との誤差を減らす描き直し	: refinement reduces source shape and position error
+：参照の明暗配置への誤差が減り、重要な線と位置の条件を維持	: improves reference luminance layout while preserving important lines and positions
+：形の保護条件を満たし、凹凸・色面の評価を改善	: preserves shape constraints and improves contour and cluster scores
+形式で「	 saved: 
+」動画を保存しました。	 video.
+の画素配分	 sample allocation
+の細部	 details
+と眼鏡	 and glasses
+風の少色数・ディザ処理が完了（職人の判断を近似する試作）	-style limited-color dithering complete (procedural approximation)
+人物の補助補正あり	Character refinements enabled
+顔の位置指定なし	No face landmarks required
+関係の補正後	After relationship refinement
+髪型・毛束の補正後	After hair refinement
+汎用整理＋目・口の補正	General cleanup + eye and mouth refinement
+汎用＋目口補正	General + eyes / mouth
+色の共通パレット	-color shared palette
+色以下	 colors or fewer
+色（正方形ピクセル PAR 1:1）	 colors (square pixels, PAR 1:1)
+色相シフト（	Hue shift (
+色面	Color cluster
+色差	Color difference
+色)	 colors)
+色）	 colors)
+ドットを変更。	 pixels changed.
+ドット。	 pixels.
+（リマップ	 (remapped: 
+（処理用に長辺1600pxへ縮小）	(resized to a 1600px long edge for processing)
+（未対応）	(unsupported)
+（Canvasで作成）	(drawn with Canvas)
+（4:3 CRT相当）	(4:3 CRT equivalent)
+（CPS-1・2	(CPS-1/2
+（SFC	(SFC
+（Mega Drive	(Mega Drive
+倍（全体）	× (overview)
+・16色を試す	 / 16 colors
+・柔らかい陰	 / soft shading
+・硬い影	 / hard shadows
+・素材の階調	 / material tones
+・色相シフト・8×8	 / hue shift / 8×8 
+）・8×8	) / 8×8 
+診断）	diagnostics)
+レトロハード横断ショーケース（SFC	Retro hardware showcase (SFC
+〜PS1 ハードウェア制約と色彩を並べて比べる。	–PS1 hardware color comparison.
+現代液晶・MD H40・Neo Geo寄り	Modern LCD / MD H40 / Neo Geo-like
+の評価が改善した	 score improved
+外形の凹凸	Contour irregularity
+形・位置などの誤差	Shape and placement error
+縮小・減色	Downsampling and quantization
+仕上げ	Finishing
+完成	Finished
+現在	Current
+候補	Candidates
+変更	Changed
+保護	Protected
+採用	Accepted
+戻す	Reverted
+見送り	Rejected
+予約	Reserved
+未指定	Unmarked
+密度	Density
+配分	Allocation
+継ぎ目	Seam
+部位	Region
+用途	Profile
+固定	Fixed
+自動	Automatic
+整理	Cleanup
+オフ	Off
+控えめに	Gently
+控えめ	Gentle
+多めに	Strongly
+多め	Strong
+強め	Strong
+処理中	Processing
+グレースケール	Grayscale
+スライド	Slides
+タイル	Tiles
+ディザの候補	Dither candidates
+ドット	 pixels
+横滲み	Horizontal bleed
+滲み	Bleed
+走査線	Scanlines
+サンプリング点を	Sampling points: 
+筆戻す	 strokes undone
+つ戻す	Undo
+手進める	Next step
+ため戻す	; reverted
+加算（B	Add (B
+件、	, 
+：予約	: reserved 
+：候補	: candidates 
+：指定	: marked 
+：採用	: accepted 
+：画素配分 採用	: allocation accepted 
+・JPEG・WebP・BMPの画像を選んでください。	, JPEG, WebP or BMP image.
+・戻す	 / reverted 
+元画像	Source image
+全体の階調と形を見直す	Review overall tones and shapes
+全体の階調と輪郭を確認する	Review overall tones and contours
+合成	Blending
+大きな色面を置く	Block in broad color clusters
+字二重線候補	-shaped double-line candidates
+実色数	Distinct colors
+少数ドット	Sparse-pixel polish
+指定した範囲：	Marked region: 
+輪郭を検討	Review contours
+配置を採用	Accept placement
+階調と輪郭を比較	Compare tones and contours
+階調を採用	Accept tonal refinement
+弱	Low
+中	Medium
+強	High
+塊	Clusters
+色	 colors
+手	steps
+REFERENCE / 元絵	REFERENCE
+WORK / 制作中	WORK IN PROGRESS
+PROCESS / 出力プレビュー	OUTPUT PREVIEW
+肌	Skin
+髪	Hair
+瞳	Eyes
+%減	% reduction

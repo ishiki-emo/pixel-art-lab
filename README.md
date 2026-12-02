@@ -23,6 +23,14 @@
 `main` へのpush時に、GitHub Actionsが検証・ビルドを実行し、`dist/` をGitHub Pagesへ公開します。
 手動で再公開する場合は、Actionsの「Publish GitHub Pages」から「Run workflow」を実行してください。
 
+## Language / 表示言語
+
+ヘッダーの **Language** で日本語・英語を切り替えられます。画面の設定、動的な判定理由、Canvas上の制作動画の字幕・HUDに反映します。画像・パレット・設定値は言語切替で変更しません。選択はブラウザーに保存され、初回はブラウザーの言語から選びます。
+
+Open [the English interface](https://ishiki-emo.github.io/pixel-art-lab/?lang=en), or choose **English** in the header. UI controls, decision messages and video captions are available in English. The language preference is saved locally; image pixels and processing settings stay unchanged. Uploaded filenames are preserved. Research documents linked from the app retain their original language.
+
+Translations are bundled in `localization-en.tsv`; `localization.js` localizes display text and Canvas labels while keeping Japanese processing identifiers unchanged. Run `node localization-check.cjs` after editing the dictionary.
+
 ## 起動
 
 Node.jsでHTMLをビルドします（Node.js 22で動作確認）。追加のnpmパッケージは不要です。
@@ -115,6 +123,7 @@ node qa-check.cjs
 node hardware-check.cjs
 node showcase-check.cjs
 node knowledge-check.cjs
+node localization-check.cjs
 ```
 
 色数上限、透明度、保護領域、線や隙間の維持条件、候補の採用・取り消し、履歴の整合、リプレイの最終画像との一致などを確認します。

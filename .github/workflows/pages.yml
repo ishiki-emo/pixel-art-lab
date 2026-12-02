@@ -44,6 +44,7 @@ jobs:
           node placement-check.cjs
           node genre-check.cjs
           node boundary-check.cjs
+          node localization-check.cjs
 
       - name: Build standalone app
         run: node build.cjs

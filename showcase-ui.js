@@ -386,4 +386,5 @@
    }
   };
  }
+window.showcaseRefreshLanguage = () => { if (isSlideOnlyMode() && showcaseSlides.length) renderShowcaseSlide(showcaseIdx); };
 })();
