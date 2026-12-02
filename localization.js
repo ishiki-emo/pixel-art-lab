@@ -1,5 +1,5 @@
 (function(root){'use strict';
-const entries=LOCALIZATION_EN_TSV.trim().split(/\r?\n/).map(line=>{const i=line.indexOf('\t');return [line.slice(0,i),line.slice(i+1)];}).filter(([a,b])=>a&&b);
+const entries=LOCALIZATION_EN_TSV.trim().split(/\r?\n/).map(line=>{const i=line.indexOf('\t');return [line.slice(0,i),line.slice(i+1).replace(/\\u0020/g,' ')];}).filter(([a,b])=>a&&b);
 const exact=new Map(entries),ordered=entries.slice().sort((a,b)=>b[0].length-a[0].length);
 const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const matcher=new RegExp(ordered.map(([a])=>escape(a)).join('|'),'g');

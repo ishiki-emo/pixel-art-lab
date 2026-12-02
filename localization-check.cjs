@@ -3,7 +3,7 @@ const tsv=fs.readFileSync(__dirname+'/localization-en.tsv','utf8'),context=vm.cr
 vm.runInContext(fs.readFileSync(__dirname+'/localization.js','utf8'),context);
 const t=(s,lang='en')=>context.PixelI18n.translate(s,lang),seen=new Map();
 for(const line of tsv.trim().split(/\r?\n/)){
- const tab=line.indexOf('\t');assert(tab>0,'Invalid dictionary entry: '+line);const ja=line.slice(0,tab),en=line.slice(tab+1);
+ const tab=line.indexOf('\t');assert(tab>0,'Invalid dictionary entry: '+line);const ja=line.slice(0,tab),en=line.slice(tab+1).replace(/\\u0020/g,' ');
  assert(en.length>0);assert(!/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(en),'Untranslated entry: '+ja);
  if(seen.has(ja))assert.equal(seen.get(ja),en,'Conflicting translation: '+ja);seen.set(ja,en);
  assert.equal(t(ja),en);assert.equal(t(ja,'ja'),ja);

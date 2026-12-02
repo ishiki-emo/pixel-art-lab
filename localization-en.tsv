@@ -340,7 +340,7 @@ L字二重線候補	L-shaped double-line candidates
 素材・柔らかい陰・硬い影も整理	Refine materials, soft shading and hard shadows
 配色後のパレット（中央・右）	Allocated palette (center and right)
 左の従来配色は別パレットです。	The original palette on the left is different.
-肌・髪・瞳の予約合計を色数上限	Keep the total skin, hair and eye reservations within the color limit of 
+肌・髪・瞳の予約合計を色数上限	Keep the total skin, hair and eye reservations within the color limit of\u0020
 以下にしてください。未指定部分にも1色以上を残します。	. Leave at least one color for unmarked regions.
 部位・陰影の指定付き作例	Sample with material and shading masks
 現在の結果に、ドットの配置整理を追加して比較	Compare the current result with refined pixel placement
@@ -421,25 +421,25 @@ L字二重線候補	L-shaped double-line candidates
 （24-bit 完成ドット絵）	(24-bit final pixel art)
 （VDP1 Mesh透過）	(VDP1 mesh transparency)
 （PS1 半透明合成）	(PS1 transparency blending)
-基準出力：	Reference output: 
-元絵から	From the source: 
+基準出力：	Reference output:\u0020
+元絵から	From the source:\u0020
 色の共通パレットへ縮小・減色	-color shared palette after downsampling and quantization
-局所候補を比較し	Compared local candidates; refined 
+局所候補を比較し	Compared local candidates; refined\u0020
 ドットを整理（ピンクが変更箇所）	pixels (changes in pink)
-細部・輪郭・色面を整えた完成状態（明度幅	Final detail, contour and cluster cleanup (luminance range: 
+細部・輪郭・色面を整えた完成状態（明度幅	Final detail, contour and cluster cleanup (luminance range:\u0020
 明度差（	Luminance range (
 ）と外形シルエットの可読性を検査（R37）	) and silhouette readability checks (R37)
 単色シルエットでポーズ・頭身・特徴の伝わりやすさを確認（R37）	Inspect pose, proportions and distinctive features in a solid silhouette (R37)
 ルール評価	Rule-based evaluation
 明度分離	Luminance separation
 シルエット	Silhouette
-（潰れ	(merged colors: 
-色制限（潰れ	-color limit (merged colors: 
-色制限（リマップ	-color limit (remapped: 
-へ量子化（実色	quantization (distinct colors: 
-・色相シフト・8×8 15色制限・横長PAR 8:7（実色	, hue shift, 15 colors per 8×8, wide PAR 8:7 (distinct colors: 
-・8×8 15色制限・NTSCコンポジット横滲み（実色	, 15 colors per 8×8, NTSC composite bleed (distinct colors: 
-・8×8 15色制限・384×224由来の縦長PAR 7:9（実色	, 15 colors per 8×8, tall PAR 7:9 from 384×224 (distinct colors: 
+（潰れ	(merged colors:\u0020
+色制限（潰れ	-color limit (merged colors:\u0020
+色制限（リマップ	-color limit (remapped:\u0020
+へ量子化（実色	quantization (distinct colors:\u0020
+・色相シフト・8×8 15色制限・横長PAR 8:7（実色	, hue shift, 15 colors per 8×8, wide PAR 8:7 (distinct colors:\u0020
+・8×8 15色制限・NTSCコンポジット横滲み（実色	, 15 colors per 8×8, NTSC composite bleed (distinct colors:\u0020
+・8×8 15色制限・384×224由来の縦長PAR 7:9（実色	, 15 colors per 8×8, tall PAR 7:9 from 384×224 (distinct colors:\u0020
 ＋VDP1固有の市松1px透過（Mesh Mode）プレビュー	 + VDP1 1px checkerboard transparency (Mesh Mode) preview
 ＋STP半透明（50%合成）による32bit世代の2D表現プレビュー	 + STP transparency (50% blend), a 32-bit-era 2D preview
 ・NTSC横滲み・蛍光体発光膨張・走査線で当時の見え方を再現	, NTSC horizontal bleed, phosphor bloom and scanlines for a period-style display
@@ -450,7 +450,7 @@ L字二重線候補	L-shaped double-line candidates
 採用した変更を次の作業へ引き継ぎます。	Keep the accepted edit for subsequent steps.
 試した色を取り消して、直前の状態に戻しました。	Revert the trial colors to the previous state.
 （小さいほど近い）	(lower is closer)
-比較中：色差	Trial color difference: 
+比較中：色差	Trial color difference:\u0020
 次の手で採用・見送りを判定	accept or revert in the next step
 元画像の形・位置との誤差	Source shape and position error
 全体のバランスを確認	Review overall balance
@@ -595,7 +595,7 @@ L字二重線候補	L-shaped double-line candidates
 ドット幅で絞り込む	-pixel refinement pass
 のつながりに沿って1ドットずつ調整する	: refine one pixel at a time along connected colors
 の大きな色と配置を置く	: block in broad colors and layout
-の色面を	: color clusters, 
+の色面を	: color clusters,\u0020
 の色面整理	 cluster cleanup
 の評価が改善した	 score improved
 の輪郭や粒への影響が改善を上回った	: contour or texture damage outweighs the improvement
@@ -622,60 +622,60 @@ L字二重線候補	L-shaped double-line candidates
 画像に合わせた整理	Image-aware cleanup
 髪型と毛束の整理	Hair silhouette and cluster cleanup
 肌・髪・瞳、柔らかい陰・硬い影をブラシで指定する元絵	Source image for marking skin, hair, eyes, soft shading and hard shadows
-現在の仕上がりと配置整理を、共通の	Current result and refined placement share 
-左は従来配色、中央・右は部位へ配分した共通	Left: original palette. Center and right: shared regional palette of 
-色（同色は共有）。塗り方候補：採用	 colors (identical colors shared). Painting trials accepted: 
+現在の仕上がりと配置整理を、共通の	Current result and refined placement share\u0020
+左は従来配色、中央・右は部位へ配分した共通	Left: original palette. Center and right: shared regional palette of\u0020
+色（同色は共有）。塗り方候補：採用	 colors (identical colors shared). Painting trials accepted:\u0020
 色で比較。動画は密度・継ぎ目・画素交換の実判定を抜粋します。	 colors. Video selects actual density, seam and pixel-swap decisions.
 色。RGB各4bit。動画は配色後の塗り方の比較です。	 colors, 4 bits per RGB channel. Video compares painting after palette allocation.
 。この配色・陰影の仕上がりを比較元に使用しています。動画は配置整理の履歴です。	. Using this color and shading result as the baseline. Video shows placement decisions.
 色、RGB各4bit。	 colors, 4 bits per RGB channel.
-件。制作映像は	. Video shows 
+件。制作映像は	. Video shows\u0020
 候補を動画に抜粋。	 selected trials in the video.
-件。外形	. Contour edits: 
-件。明暗・位置の誤差	. Luminance and placement error: 
-件。縮小・減色から	. Edits since quantization: 
+件。外形	. Contour edits:\u0020
+件。明暗・位置の誤差	. Luminance and placement error:\u0020
+件。縮小・減色から	. Edits since quantization:\u0020
 件の採否を集計しています。	 total decisions.
-件を採用。目・口の補正後から	 accepted. Changes since eye and mouth refinement: 
-件・毛束	; hair clusters: 
-表示は先頭150件。全	Showing the first 150 entries out of 
-。指定した重要範囲へ向くサンプル点	. Samples pointing into priority regions: 
-。未指定用	. Unmarked regions: 
-。格子の最大移動	. Maximum grid shift: 
-。比較は「現在	. Comparison: current 
-。遷移対象	. Transition region: 
-、交換での変更操作数	; swap edits: 
-、形・色面 採用	; shape / cluster edits accepted: 
+件を採用。目・口の補正後から	 accepted. Changes since eye and mouth refinement:\u0020
+件・毛束	; hair clusters:\u0020
+表示は先頭150件。全	Showing the first 150 entries out of\u0020
+。指定した重要範囲へ向くサンプル点	. Samples pointing into priority regions:\u0020
+。未指定用	. Unmarked regions:\u0020
+。格子の最大移動	. Maximum grid shift:\u0020
+。比較は「現在	. Comparison: current\u0020
+。遷移対象	. Transition region:\u0020
+、交換での変更操作数	; swap edits:\u0020
+、形・色面 採用	; shape / cluster edits accepted:\u0020
 用途別整理」です。	profile refinement.
 用途別の画素配分と描き直し	Profile-based sample allocation and refinement
 小キャラの識別点と輪郭	Small-sprite identity cues and contours
 人物の細部と色面	Portrait details and color clusters
 直線・角・部材のつながり	Straight edges, corners and part connections
 色面と細部のまとまり	Color-cluster and detail coherence
-完成品診断（参考）：孤立ドット候補	Final-result diagnostics (reference): isolated-pixel candidates 
-／ L字二重線候補	 / L-shaped double-line candidates 
-／ 8×8タイル超過	 / 8×8 overflow tiles 
-／ 8×8タイル	 / 8×8 tiles 
-（反転込重複	 (duplicates including flips: 
-・15色超	; over 15 colors: 
-） ／ 明度幅	) / luminance range 
-（量子化潰れ	 (colors merged by quantization: 
-色） ／ 色変化	 colors) / recolored pixels 
+完成品診断（参考）：孤立ドット候補	Final-result diagnostics (reference): isolated-pixel candidates\u0020
+／ L字二重線候補	 / L-shaped double-line candidates\u0020
+／ 8×8タイル超過	 / 8×8 overflow tiles\u0020
+／ 8×8タイル	 / 8×8 tiles\u0020
+（反転込重複	 (duplicates including flips:\u0020
+・15色超	; over 15 colors:\u0020
+） ／ 明度幅	) / luminance range\u0020
+（量子化潰れ	 (colors merged by quantization:\u0020
+色） ／ 色変化	 colors) / recolored pixels\u0020
 境界候補	Boundary candidates
 指定範囲に境界なし	Marked pixels without boundaries
 指定を適用できず現状維持	Marked pixels kept unchanged
 光方向と異なる部分指定	Local overrides conflicting with light direction
-現状維持：	Unchanged: 
-整理の判定：採用	Cleanup decisions: accepted 
-採用：	Accepted: 
-戻す：	Reverted: 
-領域の比較：採用	Regional decisions: accepted 
-領域の判定を抜粋。共通の	 regional decisions selected. Shared palette of 
+現状維持：	Unchanged:\u0020
+整理の判定：採用	Cleanup decisions: accepted\u0020
+採用：	Accepted:\u0020
+戻す：	Reverted:\u0020
+領域の比較：採用	Regional decisions: accepted\u0020
+領域の判定を抜粋。共通の	 regional decisions selected. Shared palette of\u0020
 ：元の境界を参照しながら局所評価を改善	: improves the local score using original boundaries
 ：元画像の形・位置との誤差を十分に減らせないため戻す	: revert because source shape and position error does not improve enough
 ：元画像の形・位置との誤差を減らす描き直し	: refinement reduces source shape and position error
 ：参照の明暗配置への誤差が減り、重要な線と位置の条件を維持	: improves reference luminance layout while preserving important lines and positions
 ：形の保護条件を満たし、凹凸・色面の評価を改善	: preserves shape constraints and improves contour and cluster scores
-形式で「	 saved: 
+形式で「	 saved:\u0020
 」動画を保存しました。	 video.
 の画素配分	 sample allocation
 の細部	 details
@@ -697,7 +697,7 @@ L字二重線候補	L-shaped double-line candidates
 色）	 colors)
 ドットを変更。	 pixels changed.
 ドット。	 pixels.
-（リマップ	 (remapped: 
+（リマップ	 (remapped:\u0020
 （処理用に長辺1600pxへ縮小）	(resized to a 1600px long edge for processing)
 （未対応）	(unsupported)
 （Canvasで作成）	(drawn with Canvas)
@@ -710,8 +710,8 @@ L字二重線候補	L-shaped double-line candidates
 ・柔らかい陰	 / soft shading
 ・硬い影	 / hard shadows
 ・素材の階調	 / material tones
-・色相シフト・8×8	 / hue shift / 8×8 
-）・8×8	) / 8×8 
+・色相シフト・8×8	 / hue shift / 8×8\u0020
+）・8×8	) / 8×8\u0020
 診断）	diagnostics)
 レトロハード横断ショーケース（SFC	Retro hardware showcase (SFC
 〜PS1 ハードウェア制約と色彩を並べて比べる。	–PS1 hardware color comparison.
@@ -754,20 +754,20 @@ L字二重線候補	L-shaped double-line candidates
 横滲み	Horizontal bleed
 滲み	Bleed
 走査線	Scanlines
-サンプリング点を	Sampling points: 
+サンプリング点を	Sampling points:\u0020
 筆戻す	 strokes undone
 つ戻す	Undo
 手進める	Next step
 ため戻す	; reverted
 加算（B	Add (B
-件、	, 
-：予約	: reserved 
-：候補	: candidates 
-：指定	: marked 
-：採用	: accepted 
-：画素配分 採用	: allocation accepted 
+件、	,\u0020
+：予約	: reserved\u0020
+：候補	: candidates\u0020
+：指定	: marked\u0020
+：採用	: accepted\u0020
+：画素配分 採用	: allocation accepted\u0020
 ・JPEG・WebP・BMPの画像を選んでください。	, JPEG, WebP or BMP image.
-・戻す	 / reverted 
+・戻す	 / reverted\u0020
 元画像	Source image
 全体の階調と形を見直す	Review overall tones and shapes
 全体の階調と輪郭を確認する	Review overall tones and contours
@@ -776,7 +776,7 @@ L字二重線候補	L-shaped double-line candidates
 字二重線候補	-shaped double-line candidates
 実色数	Distinct colors
 少数ドット	Sparse-pixel polish
-指定した範囲：	Marked region: 
+指定した範囲：	Marked region:\u0020
 輪郭を検討	Review contours
 配置を採用	Accept placement
 階調と輪郭を比較	Compare tones and contours
